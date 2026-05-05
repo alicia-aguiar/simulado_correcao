@@ -24,7 +24,7 @@ class ProdutoEdit extends Component
 
         }
 
-        $this->produto_id = $produto->produto_id;
+        $this->produto_id = $produto->id;
         $this->nome = $produto->nome;
         $this->valor = $produto->valor;
         $this->qtd_estoque = $produto->qtd_estoque;
