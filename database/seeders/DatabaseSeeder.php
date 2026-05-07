@@ -17,8 +17,8 @@ class DatabaseSeeder extends Seeder
     {
         // User::factory(10)->create();
 
-        // Usuário
 
+        // Usuário
         User::create([
             'name' => 'Admin',
             'email' => 'admin@senai.br',
@@ -26,7 +26,6 @@ class DatabaseSeeder extends Seeder
         ]);
 
         // Produto
-
         Produto::create([
             'nome' => 'Martelo',
             'valor' => 50.99 ,

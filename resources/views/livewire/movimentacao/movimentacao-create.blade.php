@@ -41,16 +41,16 @@
                             <div class="mb-3">
                                 <label class="form-label">Tipo</label>
                                 <select class="form-select" wire:model='tipo'>
-                                    <option volue="entrada">Entrada</option>
-                                    <option volue="saida">Saída</option>
+                                    <option value="entrada">Entrada</option>
+                                    <option value="saida">Saída</option>
                                 </select>
                             </div>
                         </div>
                         <div class="col-md-3">
                             <div class="mb-3">
                                 <label class="form-label">Quantidade</label>
-                                <input type="number" class="form-control" wire:model='quantidade_movimentada'>
-                            @error('quantidade_movimentada')
+                                <input type="number" class="form-control" wire:model='quantidade_movimentacao'>
+                            @error('quantidade_movimentacao')
                             <span class="text-danger">{{$message}}</span>
                             @enderror
                             </div>
