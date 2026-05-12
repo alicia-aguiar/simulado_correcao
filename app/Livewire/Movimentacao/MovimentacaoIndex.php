@@ -21,6 +21,9 @@ public function delete($id){
     
     public function render()
     {
-        return view('livewire.movimentacao.movimentacao-index');
+        $movimentacoes = Movimentacao::where('produto_id', 'like', '%'. $this->search. '%')->get();
+        return view('livewire.movimentacao.movimentacao-index', compact('movimentacoes'));
     }
 }
+// $movimentacoes = Movimentacao::orderBy('data_movimentacao', 'desc')->get();
+
